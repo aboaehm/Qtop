@@ -1,0 +1,19 @@
+{
+  "name": "محافظ المحل",
+  "short_name": "محافظ المحل",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#1246a3",
+  "icons": [
+    {
+      "src": "./wallet-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
